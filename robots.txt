@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /taxsolutions/admin/
+Sitemap: https://a-zcare.github.io/taxsolutions/sitemap.xml
